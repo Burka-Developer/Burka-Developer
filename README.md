@@ -1,124 +1,156 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Sania Kiran — AI Automation Engineer" />
+`VEIL & STRIKE · LAHORE, PK` &nbsp;·&nbsp; `3+ yrs MERN · 97% ML Accuracy`
+
+# Engineering solutions in the quiet hours.
+
+**Code and knowledge are the strike** — building AI agents, ML verification pipelines,
+and production MERN applications.
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=EB459E&center=true&vCenter=true&width=820&lines=Building+AI+agents+that+do+the+repetitive+work;Full-stack+MERN+%2B+RAG+%2B+automation+pipelines;Security+research+with+agentic+systems;BSCS+%E2%80%A2+Lahore%2C+Pakistan" alt="Typing intro" />
-
-<br/>
-
-<a href="https://www.burkadeveloper.tech/"><img src="https://img.shields.io/badge/Portfolio-burkadeveloper.tech-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/sania-kiran"><img src="https://img.shields.io/badge/LinkedIn-Sania_Kiran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/burkadeveloper"><img src="https://img.shields.io/badge/LeetCode-burkadeveloper-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="https://x.com/burkadeveloper"><img src="https://img.shields.io/badge/X-%40burkadeveloper-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://medium.com/@burkadeveloper"><img src="https://img.shields.io/badge/Medium-%40burkadeveloper-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Burka-Developer&style=for-the-badge&color=5865f2&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/Burka-Developer?style=for-the-badge&color=eb459e&label=FOLLOWERS" alt="Followers"/>
-<img src="https://img.shields.io/badge/OPEN_TO-AI_Automation_Projects-3fb950?style=for-the-badge" alt="Open to AI automation projects"/>
+<a href="https://www.burkadeveloper.tech/"><img src="https://img.shields.io/badge/Portfolio-burkadeveloper.tech-0969DA?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/sania-kiran"><img src="https://img.shields.io/badge/LinkedIn-in%2Fsania--kiran-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://huggingface.co/saniakiran"><img src="https://img.shields.io/badge/Hugging_Face-saniakiran-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
+<a href="mailto:developersaniakiran@gmail.com"><img src="https://img.shields.io/badge/Email-developersaniakiran%40gmail.com-1A7F37?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Status-Available_·_2026-1A7F37?style=flat-square" alt="Available 2026"/>
 
 </div>
 
 ---
 
-## 🖥️ The Control Room
+## About Me
 
-Most developers write code. **I build systems that run themselves** — AI agents wired into real pipelines for content, stock media, clipping, and security research, with a human gate where it matters.
+I'm **Sania Kiran**, a seventh-semester BSCS student specialising in full-stack development, machine learning, and backend automation. Between lectures, inter-city commuting, and mentoring junior developers, I ship resilient systems that eliminate manual grind and spam.
 
-```text
-┌─────────────────────────────────────────────────────────────────┐
-│  BURKA-OS v7.0                          Lahore, Pakistan        │
-├─────────────────────────────────────────────────────────────────┤
-│  operator     : Sania Kiran — BSCS, 7th semester                │
-│  core         : AI automation · agentic systems · MERN          │
-│  modules      : RAG apps · bug-hunting agents · media pipelines │
-│  learning     : networking · DSA · ML/DL · AI security          │
-│  philosophy   : automate the repetitive, engineer the valuable  │
-└─────────────────────────────────────────────────────────────────┘
-```
+- 💼 Software Intern · **Sand Dynamics**
+- 📍 Raiwind / Lahore, Pakistan
+- 🎓 BSCS · 7th Semester
+- 🌐 [burkadeveloper.tech](https://www.burkadeveloper.tech/)
 
-## 🤖 What I Build
+> *By day — a CS student, tutor, and commuter. By night — building AI agents that fight inefficiency, spam, and the manual grind.*
 
-| System | What it does | Stack |
-|---|---|---|
-| **Agentic automation pipelines** | AI agents that research, generate, QA and package content end-to-end | LLM agents · Python · Node.js |
-| **Stock media engine** | Buyer-first research → prompts → generation → QA → upload-ready batches | Image/video models · metadata pipelines |
-| **YouTube / clipping automation** | Automated clip discovery, editing and publishing workflows | FFmpeg · APIs · scheduling |
-| **AI-assisted security research** | Recon, scope mapping and code audit with agent workflows | Python · recon tooling · LLM analysis |
-| **Full-stack web apps** | Production MERN applications, auth to deployment | MongoDB · Express · React · Node |
-| **RAG applications** | Retrieval-augmented chat over real documents | Embeddings · vector search · LLMs |
+---
 
-## 🛠️ Arsenal
+## Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Spam Detection & Verification
+`97% catch rate`
+
+ML spam classifier paired with a SHA-256 cryptographic integrity layer for campaign verification.
+
+`Python` · `ML` · `SHA-256` — Sand Dynamics
+
+</td>
+<td width="50%" valign="top">
+
+### Anomaly Detection Pipeline
+`Deployed`
+
+Unsupervised Isolation Forest model running on streaming data inside containerised Docker services.
+
+`Python` · `Isolation Forest` · `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Auto Prompts
+`Production`
+
+End-to-end YouTube content automation workflow powered by LLM-generated prompt pipelines.
+
+`Python` · `LLM` · `Automation`
+
+</td>
+<td width="50%" valign="top">
+
+### [Full-Stack E-commerce](https://github.com/Burka-Developer/e-commerce-)
+`Saudi Client`
+
+Production MERN & Next.js storefront featuring secure payments, authentication, and admin dashboard.
+
+`MERN` · `Next.js` · `Payments`
+
+</td>
+</tr>
+</table>
+
+---
+
+## Experience
+
+**Software Intern · Sand Dynamics** — `Mar – Jun 2026`
+Built full-stack architecture for an AI campaign verification platform, trained an ML spam classifier to 97% accuracy, and integrated SHA-256 hashing for data integrity.
+
+**Full Stack Developer · Freelance & Open Source** — `2024 – Present`
+Delivered production MERN apps for Saudi clients, engineered LLM agent automation pipelines, and built campus scheduling tools.
+
+**Programming Tutor · Campus Lab & Community** — `2023 – 2024`
+Taught Python and web fundamentals to junior CS students through live-coded curriculum and practical workshops.
+
+---
+
+## Tech Stack
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Languages & Web**
+
+`Python` `JavaScript` `TypeScript`
+`React` `Next.js` `Node.js`
+`Express.js` `MongoDB`
+
+</td>
+<td width="33%" valign="top">
+
+**AI & Machine Learning**
+
+`AI Agents` `LLM Pipelines`
+`RAG` `Isolation Forest`
+`Spam Classification`
+
+</td>
+<td width="33%" valign="top">
+
+**Cloud & Integrity**
+
+`Docker` `Cloud Run`
+`HF Spaces` `Linux VMs`
+`SHA-256`
+
+</td>
+</tr>
+</table>
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,java,html,css" alt="Languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Burka-Developer&show_icons=true&hide_border=true&title_color=0969DA&icon_color=1A7F37&text_color=424753" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Burka-Developer&layout=compact&hide_border=true&title_color=0969DA&text_color=424753" alt="Top languages"/>
 
-**Full-Stack**
 <br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,postgres,redis,tailwind" alt="Full-stack"/>
 
-**AI / Automation**
-<br/>
-<img src="https://img.shields.io/badge/LLM_Agents-5865F2?style=for-the-badge" alt="LLM Agents"/>
-<img src="https://img.shields.io/badge/RAG-EB459E?style=for-the-badge" alt="RAG"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-00D4FF?style=for-the-badge&logoColor=black" alt="Prompt Engineering"/>
-<img src="https://img.shields.io/badge/Workflow_Automation-3FB950?style=for-the-badge" alt="Workflow Automation"/>
-<img src="https://img.shields.io/badge/Security_Research-FEE75C?style=for-the-badge&logoColor=black" alt="Security Research"/>
-
-**Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman,figma" alt="Tools"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Burka-Developer&hide_border=true&ring=0969DA&fire=1A7F37&currStreakLabel=0969DA" alt="Contribution streak"/>
 
 </div>
 
-## 📊 Live Stats
+---
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Burka-Developer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=eb459e&icon_color=00d4ff&text_color=e6edf3" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Burka-Developer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=eb459e&text_color=e6edf3" alt="Top languages"/>
+**Open to AI automation projects, ML pipelines, and full-stack builds.**
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Burka-Developer&theme=tokyonight&hide_border=true&background=0d1117&ring=eb459e&fire=00d4ff&currStreakLabel=eb459e" alt="Streak stats"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Burka-Developer&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d4ff&line=eb459e&point=ffffff" width="100%" alt="Activity graph"/>
-
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Burka-Developer/Burka-Developer/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake — enable the GitHub Action in SETUP.md"/>
-
-</div>
-
-## 🎯 2027 Roadmap
-
-```text
-[██████████░░░░░░░░░░]  Agentic red-team systems — hunting bugs + AI systems
-[████████░░░░░░░░░░░░]  AI automation products with real users
-[██████░░░░░░░░░░░░░░]  RAG + LLM app engineering depth
-[████░░░░░░░░░░░░░░░░]  Cloud identity security (Entra / Azure)
-```
-
-## 💬 Let's Build
-
-- 🤝 **Open to:** AI automation projects, agentic workflow builds, full-stack MVPs
-- 🌱 **Currently learning:** AI security, networking, ML/DL depth
-- ⚡ **Fun fact:** my pipelines have generated and packaged hundreds of stock assets while I slept
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5865f2,50:eb459e,100:00d4ff&height=110&section=footer&text=Automate%20the%20repetitive.%20Engineer%20the%20valuable.&fontSize=20&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer"/>
+[Portfolio](https://www.burkadeveloper.tech/) · [LinkedIn](https://www.linkedin.com/in/sania-kiran) · [Hugging Face](https://huggingface.co/saniakiran) · [Email](mailto:developersaniakiran@gmail.com)
 
 </div>
